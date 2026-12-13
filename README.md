@@ -47,6 +47,11 @@
       ➜ Feb 2025 - Jul 2025 | Developer Programmer at <a href="http://digimaker.com.au">Digimaker</a> (Contract) <br/>
       ➜ Jan 2025 - Jan 2025 | Innovation Intern at <a href="https://www.unicef.org/">UNICEF</a> (Monash Innovation Guarantee Internship) <br/>
       ➜ May 2024 - Jun 2025 | Project Lead at <a href="https://www.wired.org.au/">Monash Faculty of Information Technology Society</a> (Student Society) <br/>
+      ➜ Oct 2023 - Feb 2024 | Cameriere at <a href="https://misterbianco.com.au/">Mister Bianco</a> (Part-Time) <br/>
+      ➜ Aug 2023 - Aug 2023 | Video Editor at Envisioned Films (Contract) <br/>
+      ➜ Feb 2022 - Dec 2022 | Cameriere at <a href="https://www.crinitis.com.au/">Criniti's</a> (Part-Time) <br/>
+      ➜ Nov 2021 - Feb 2022 | Cherry Picker at <a href="https://reidfruits.com/">Reid Fruits</a> (Seasonal) <br/>
+      ➜ Jan 2018 - Dec 2021 | Independent Game Developer (Freelance) <br/>
     </td>
   </tr>
 </table>
