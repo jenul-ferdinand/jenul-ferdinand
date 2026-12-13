@@ -24,9 +24,7 @@
   <tr>
     <td>
       <p><b>EDUCATION</b></p>
-      <p><sub>
-        ➜ Bachelor of Computer Science at Monash University | Graduating Nov 2026 <br/><br/>
-      </sub></p>
+      ➜ Bachelor of Computer Science at Monash University | Graduating Nov 2026 <br/>
     </td>
   </tr>
 </table>
