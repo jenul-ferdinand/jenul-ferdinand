@@ -64,6 +64,45 @@
 
 #
 
+<table>
+  <tr>
+    <td>
+      <p><b>PUBLIC PROJECTS</b></p>
+      ➜ <a href="https://github.com/wiredmonash/monstar">MonSTAR</a> | Course review and student support platform for Monash University, by WIRED <br/>
+      ➜ <a href="https://github.com/jenul-ferdinand/algorithms">Algorithms</a> | Algorithms and data structures from FIT1008, FIT2004 and FIT3155 at Monash University <br/>
+      ➜ <a href="https://github.com/jenul-ferdinand/antrum">Antrum MK1</a> | UNIHACK '26 first place: hardware, backend, frontend and 3D designs <br/>
+      ➜ <a href="https://github.com/jenul-ferdinand/chariot">Chariot</a> | Software-in-the-loop simulation for MCAV's autonomous vehicles <br/>
+      ➜ <a href="https://github.com/jenul-ferdinand/PDF-Annotated">PDF Annotated</a> | PDF viewer for VS Code with in-place annotations <br/>
+      ➜ <a href="https://github.com/jenul-ferdinand/doomsday">Doomsday</a> | Nuclear survival guides and an offline stack: all of Wikipedia, local AI, mesh networking <br/>
+      ➜ <a href="https://github.com/jenul-ferdinand/material-icons-win">Material Icons for Windows</a> | VS Code's Material file icons in Windows File Explorer, for over 1,000 file types <br/>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>
+      <p><b>AGENT SKILLS</b></p>
+      ➜ <a href="https://github.com/jenul-ferdinand/skills">Skills Directory</a> | Claude Code plugin marketplace for installing skills<br/>
+      ➜ <a href="https://github.com/jenul-ferdinand/cashew-skill">Cashew Budget Logger</a> | Logs your spending into the Cashew budgeting app from plain text <br/>
+      ➜ <a href="https://github.com/jenul-ferdinand/etoro-skill">eToro Portfolio</a> | Reads your live eToro portfolio before answering investment questions <br/>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>
+      <p><b>CLAUDE CODE MODS</b></p>
+      ➜ <a href="https://github.com/jenul-ferdinand/ccstatusline">CCStatusline</a> | Claude Code status line showing context and rate limits, with a projection of your 5-hour limit <br/>
+      ➜ <a href="https://github.com/jenul-ferdinand/ccmods">Mods Directory</a> | Claude Code plugin marketplace for installing mods <br/>
+      ➜ <a href="https://github.com/jenul-ferdinand/ccmods/tree/HEAD/plugins/node-modules-guard">node_modules Guard</a> | Stops Claude from running slow searches across node_modules <br/>
+    </td>
+  </tr>
+</table>
+
+#
+
 I mainly **write code** in 
 
 <img src="https://skillicons.dev/icons?i=py,ts,c,cs">
