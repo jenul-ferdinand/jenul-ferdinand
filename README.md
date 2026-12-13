@@ -23,7 +23,7 @@
 <table>
   <tr>
     <td>
-      <p style="color: #eb4034"><b>EDUCATION</b></p>
+      <p><b>EDUCATION</b></p>
       <p><sub>
         ➜ Bachelor of Computer Science at Monash University | Graduating Nov 2026 <br/><br/>
       </sub></p>
@@ -34,7 +34,7 @@
 <table>
   <tr>
     <td>
-      <p style="color: #34eb6b"><b>CURRENT EXPERIENCE</b></p>
+      <p><b>CURRENT EXPERIENCE</b></p>
       <p><sub>
         ➜ Sep 2026 - Present | Software Engineer at <a href="http://www.lewis.com.au/">Lewis Australia</a> <br/>
         ➜ May 2026 - Sep 2026 | Software Engineering Intern at <a href="http://www.lewis.com.au/">Lewis Australia</a> <br/><br/>
@@ -46,7 +46,7 @@
 <table>
   <tr>
     <td>
-      <p style="color: #34b4eb"><b>PAST EXPERIENCE</b></p>
+      <p><b>PAST EXPERIENCE</b></p>
       <p><sub>
         ➜ Aug 2025 - Jul 2026 | Software Team Member at <a href="http://monashcav.com">Monash Connected Autonomous Vehicle</a> (Student Team for FYP) <br/>
         ➜ Jul 2025 - May 2026 | Backend Developer at <a href="http://plandid.com.au">Plandid</a> (Part-Time) <br/>
