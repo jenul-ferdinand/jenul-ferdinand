@@ -24,7 +24,10 @@
   <tr>
     <td>
       <p><b>EDUCATION</b></p>
-      ➜ Bachelor of Computer Science at Monash University | Graduating Nov 2026 <br/>
+      ➜ Bachelor of Computer Science at Monash University | Graduated <br/>
+      ➜ Year 11-12, Tasmanian Certificate of Education (TCE) at Hobart College | Graduated <br/>
+      ➜ Year 9-10 at Taroona High School <br/>
+      ➜ Year 7-8 at Glen Waverley Secondary College <br/>
     </td>
   </tr>
 </table>
