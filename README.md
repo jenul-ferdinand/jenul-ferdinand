@@ -32,30 +32,18 @@
 <table>
   <tr>
     <td>
-      <p><b>CURRENT EXPERIENCE</b></p>
-      <p><sub>
-        ➜ Sep 2026 - Present | Software Engineer at <a href="http://www.lewis.com.au/">Lewis Australia</a> <br/>
-        ➜ May 2026 - Sep 2026 | Software Engineering Intern at <a href="http://www.lewis.com.au/">Lewis Australia</a> <br/><br/>
-      </sub></p>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td>
-      <p><b>PAST EXPERIENCE</b></p>
-      <p><sub>
-        ➜ Aug 2025 - Jul 2026 | Software Team Member at <a href="http://monashcav.com">Monash Connected Autonomous Vehicle</a> (Student Team for FYP) <br/>
-        ➜ Jul 2025 - May 2026 | Backend Developer at <a href="http://plandid.com.au">Plandid</a> (Part-Time) <br/>
-        ➜ Oct 2024 - May 2026 | Technology Mentor at <a href="http://digimaker.com.au/">Digimaker</a> (Part-Time) <br/>
-        ➜ Jan 2026 - Feb 2026 | Developer Programmer at <a href="http://digimaker.com.au">Digimaker</a> (Contract) <br/>
-        ➜ Aug 2025 - Dec 2025 | AI Developer at <a href="https://www.monatt.org/">Monash Assistive Tech Team</a> (Student Team) <br/>
-        ➜ Aug 2025 - Oct 2025 | AI Enablement Intern at <a href="https://www.hawthornfc.com.au/">Hawthorn Football Club</a> (Internship) <br/>
-        ➜ Feb 2025 - Jul 2025 | Developer Programmer at <a href="http://digimaker.com.au">Digimaker</a> (Contract) <br/>
-        ➜ Jan 2025 - Jan 2025 | Innovation Intern at <a href="https://www.unicef.org/">UNICEF</a> (Monash Innovation Guarantee Internship) <br/>
-        ➜ May 2024 - Jun 2025 | Project Lead at <a href="https://www.wired.org.au/">Monash Faculty of Information Technology Society</a> (Student Society) <br/><br/>
-      </sub></p>
+      <p><b>EXPERIENCE</b></p>
+      ➜ Sep 2026 - Present | Software Engineer at <a href="http://www.lewis.com.au/">Lewis Australia</a> <br/>
+      ➜ May 2026 - Sep 2026 | Software Engineering Intern at <a href="http://www.lewis.com.au/">Lewis Australia</a> <br/>
+      ➜ Aug 2025 - Jul 2026 | Software Team Member at <a href="http://monashcav.com">Monash Connected Autonomous Vehicle</a> (Student Team for FYP) <br/>
+      ➜ Jul 2025 - May 2026 | Backend Developer at <a href="http://plandid.com.au">Plandid</a> (Part-Time) <br/>
+      ➜ Oct 2024 - May 2026 | Technology Mentor at <a href="http://digimaker.com.au/">Digimaker</a> (Part-Time) <br/>
+      ➜ Jan 2026 - Feb 2026 | Developer Programmer at <a href="http://digimaker.com.au">Digimaker</a> (Contract) <br/>
+      ➜ Aug 2025 - Dec 2025 | AI Developer at <a href="https://www.monatt.org/">Monash Assistive Tech Team</a> (Student Team) <br/>
+      ➜ Aug 2025 - Oct 2025 | AI Enablement Intern at <a href="https://www.hawthornfc.com.au/">Hawthorn Football Club</a> (Internship) <br/>
+      ➜ Feb 2025 - Jul 2025 | Developer Programmer at <a href="http://digimaker.com.au">Digimaker</a> (Contract) <br/>
+      ➜ Jan 2025 - Jan 2025 | Innovation Intern at <a href="https://www.unicef.org/">UNICEF</a> (Monash Innovation Guarantee Internship) <br/>
+      ➜ May 2024 - Jun 2025 | Project Lead at <a href="https://www.wired.org.au/">Monash Faculty of Information Technology Society</a> (Student Society) <br/>
     </td>
   </tr>
 </table>
