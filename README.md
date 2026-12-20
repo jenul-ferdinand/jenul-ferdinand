@@ -124,4 +124,4 @@ When it comes to doing **frontend** stuff
 
 At **work** I use
 
-<img height="48" src="https://skillicons.dev/icons?i=py"> <img height="48" alt="Plone 6" title="Plone 6" src="https://avatars.githubusercontent.com/u/72034?s=96"> <img height="48" src="https://skillicons.dev/icons?i=postgres"> <img height="48" alt="MariaDB" title="MariaDB" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/mariadb.svg"> <img height="48" src="https://skillicons.dev/icons?i=debian,docker"> <img height="48" alt="Komodo" title="Komodo" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/komodo.svg">
+<img height="48" src="https://skillicons.dev/icons?i=py"> <img height="48" alt="Plone 6" title="Plone 6" src="https://avatars.githubusercontent.com/u/72034?s=96"> <img height="48" src="https://skillicons.dev/icons?i=postgres"> <img height="48" alt="MariaDB" title="MariaDB" src="icons/mariadb.svg"> <img height="48" src="https://skillicons.dev/icons?i=debian,docker"> <img height="48" alt="Komodo" title="Komodo" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/komodo.svg">
