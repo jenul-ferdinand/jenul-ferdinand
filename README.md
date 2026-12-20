@@ -108,11 +108,11 @@
 
 I mainly **write code** in 
 
-<img src="https://skillicons.dev/icons?i=py,ts,c,cs">
+<img src="https://skillicons.dev/icons?i=py,ts,js,c">
 
 Focused on **backend development** with these frameworks
 
-<img src="https://skillicons.dev/icons?i=fastapi,express,dotnet">
+<img src="https://skillicons.dev/icons?i=fastapi,express">
 
 With these as my goto **databases**
 
