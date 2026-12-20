@@ -76,6 +76,15 @@
 <table>
   <tr>
     <td>
+      <p><b>MCP SERVERS</b></p>
+      ➜ <a href="https://github.com/jenul-ferdinand/multi-email-mcp">Multi Email</a> | Gives your agent several email accounts at once, one server per mailbox <br/>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>
       <p><b>AGENT SKILLS</b></p>
       ➜ <a href="https://github.com/jenul-ferdinand/skills">Skills Directory</a> | Claude Code plugin marketplace for installing skills<br/>
       ➜ <a href="https://github.com/jenul-ferdinand/cashew-skill">Cashew Budget Logger</a> | Logs your spending into the Cashew budgeting app from plain text <br/>
