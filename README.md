@@ -36,22 +36,22 @@
   <tr>
     <td>
       <p><b>EXPERIENCE</b></p>
-      ➜ Sep 2026 - Present | Software Engineer at <a href="http://www.lewis.com.au/">Lewis Australia</a> <br/>
-      ➜ May 2026 - Sep 2026 | Software Engineering Intern at <a href="http://www.lewis.com.au/">Lewis Australia</a> <br/>
-      ➜ Aug 2025 - Jul 2026 | Software Team Member at <a href="http://monashcav.com">Monash Connected Autonomous Vehicle</a> (Student Team for FYP) <br/>
-      ➜ Jul 2025 - May 2026 | Backend Developer at <a href="http://plandid.com.au">Plandid</a> (Part-Time) <br/>
-      ➜ Oct 2024 - May 2026 | Technology Mentor at <a href="http://digimaker.com.au/">Digimaker</a> (Part-Time) <br/>
-      ➜ Jan 2026 - Feb 2026 | Developer Programmer at <a href="http://digimaker.com.au">Digimaker</a> (Contract) <br/>
-      ➜ Aug 2025 - Dec 2025 | AI Developer at <a href="https://www.monatt.org/">Monash Assistive Tech Team</a> (Student Team) <br/>
-      ➜ Aug 2025 - Oct 2025 | AI Enablement Intern at <a href="https://www.hawthornfc.com.au/">Hawthorn Football Club</a> (Internship) <br/>
-      ➜ Feb 2025 - Jul 2025 | Developer Programmer at <a href="http://digimaker.com.au">Digimaker</a> (Contract) <br/>
-      ➜ Jan 2025 - Jan 2025 | Innovation Intern at <a href="https://www.unicef.org/">UNICEF</a> (Monash Innovation Guarantee Internship) <br/>
-      ➜ May 2024 - Jun 2025 | Project Lead at <a href="https://www.wired.org.au/">Monash Faculty of Information Technology Society</a> (Student Society) <br/>
-      ➜ Oct 2023 - Feb 2024 | Cameriere at <a href="https://misterbianco.com.au/">Mister Bianco</a> (Part-Time) <br/>
-      ➜ Aug 2023 - Aug 2023 | Video Editor at Envisioned Films (Contract) <br/>
-      ➜ Feb 2022 - Dec 2022 | Cameriere at <a href="https://www.crinitis.com.au/">Criniti's</a> (Part-Time) <br/>
-      ➜ Nov 2021 - Feb 2022 | Cherry Picker at <a href="https://reidfruits.com/">Reid Fruits</a> (Seasonal) <br/>
-      ➜ Jan 2018 - Dec 2021 | Independent Game Developer (Freelance) <br/>
+      ➜ Sep 2026 - Present | Software Engineer at <a href="http://www.lewis.com.au/">Lewis Australia</a> (Full-Time) <br/>
+      ➜ May 2026 - Sep 2026 | Software Engineering Intern at <a href="http://www.lewis.com.au/">Lewis Australia</a> (Casual) <code>5 mos</code> <br/>
+      ➜ Aug 2025 - Jul 2026 | Software Team Member at <a href="http://monashcav.com">Monash Connected Autonomous Vehicle</a> (FYP) <code>1 yr</code> <br/>
+      ➜ Jul 2025 - May 2026 | Backend Developer at <a href="http://plandid.com.au">Plandid</a> (Part-Time) <code>11 mos</code> <br/>
+      ➜ Oct 2024 - May 2026 | Technology Mentor at <a href="http://digimaker.com.au/">Digimaker</a> (Part-Time) <code>1 yr 8 mos</code> <br/>
+      ➜ Jan 2026 - Feb 2026 | Developer Programmer at <a href="http://digimaker.com.au">Digimaker</a> (Contract) <code>2 mos</code> <br/>
+      ➜ Aug 2025 - Dec 2025 | AI Developer at <a href="https://www.monatt.org/">Monash Assistive Tech Team</a> (Student Team) <code>5 mos</code> <br/>
+      ➜ Aug 2025 - Oct 2025 | AI Enablement Intern at <a href="https://www.hawthornfc.com.au/">Hawthorn Football Club</a> (Internship) <code>3 mos</code> <br/>
+      ➜ Feb 2025 - Jul 2025 | Developer Programmer at <a href="http://digimaker.com.au">Digimaker</a> (Contract) <code>6 mos</code> <br/>
+      ➜ Jan 2025 | Innovation Intern at <a href="https://www.unicef.org/">UNICEF</a> (Monash Innovation Guarantee Internship) <code>1 mo</code> <br/>
+      ➜ May 2024 - Jun 2025 | Project Lead at <a href="https://www.wired.org.au/">Monash Faculty of Information Technology Society</a> <code>1 yr 2 mos</code> <br/>
+      ➜ Oct 2023 - Feb 2024 | Cameriere at <a href="https://misterbianco.com.au/">Mister Bianco</a> (Part-Time) <code>5 mos</code> <br/>
+      ➜ Aug 2023 | Video Editor at Envisioned Films (Contract) <code>1 mo</code> <br/>
+      ➜ Feb 2022 - Dec 2022 | Cameriere at <a href="https://www.crinitis.com.au/">Criniti's</a> (Part-Time) <code>11 mos</code> <br/>
+      ➜ Nov 2021 - Feb 2022 | Cherry Picker at <a href="https://reidfruits.com/">Reid Fruits</a> (Seasonal) <code>4 mos</code> <br/>
+      ➜ Jan 2018 - Dec 2021 | Independent Game Developer (Freelance) <code>4 yrs</code> <br/>
     </td>
   </tr>
 </table>
