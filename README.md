@@ -40,7 +40,7 @@
       ➜ May 2026 - Sep 2026 | Software Engineering Intern at <a href="http://www.lewis.com.au/">Lewis Australia</a> (Casual) <code>5 mos</code> <br/>
       ➜ Aug 2025 - Jul 2026 | Software Team Member at <a href="http://monashcav.com">Monash Connected Autonomous Vehicle</a> (FYP) <code>1 yr</code> <br/>
       ➜ Jul 2025 - May 2026 | Backend Developer at <a href="http://plandid.com.au">Plandid</a> (Part-Time) <code>11 mos</code> <br/>
-      ➜ Oct 2024 - May 2026 | Technology Mentor at <a href="http://digimaker.com.au/">Digimaker</a> (Part-Time) <code>1 yr 8 mos</code> <br/>
+      ➜ Oct 2024 - May 2026 | Technology Mentor at <a href="http://digimaker.com.au/">Digimaker</a> (Contract) <code>1 yr 8 mos</code> <br/>
       ➜ Jan 2026 - Feb 2026 | Developer Programmer at <a href="http://digimaker.com.au">Digimaker</a> (Contract) <code>2 mos</code> <br/>
       ➜ Aug 2025 - Dec 2025 | AI Developer at <a href="https://www.monatt.org/">Monash Assistive Tech Team</a> (Student Team) <code>5 mos</code> <br/>
       ➜ Aug 2025 - Oct 2025 | AI Enablement Intern at <a href="https://www.hawthornfc.com.au/">Hawthorn Football Club</a> (Internship) <code>3 mos</code> <br/>
